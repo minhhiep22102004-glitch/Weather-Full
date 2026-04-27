@@ -1,0 +1,70 @@
+/* ================= Login.css ================= */
+
+/* Hiệu ứng trôi lơ lửng chung */
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+  }
+  
+  /* Sao lấp lánh (Twinkle) */
+  @keyframes twinkle {
+    0%, 100% { opacity: 0.2; transform: scale(0.8); }
+    50% { opacity: 1; transform: scale(1.2) rotate(45deg); }
+  }
+  
+  /* Sao băng xẹt qua (Shooting Star) */
+  @keyframes shooting {
+    0% { transform: translateX(200px) translateY(-200px) rotate(-45deg); opacity: 1; width: 0; }
+    30% { width: 150px; }
+    100% { transform: translateX(-600px) translateY(600px) rotate(-45deg); opacity: 0; width: 0; }
+  }
+  
+  /* Vệt nắng xoay vòng (Sun Rays) */
+  @keyframes spin-slow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+  
+  /* Icon lượn sóng liên tiếp (Wave) */
+  @keyframes bounce-wave {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+  
+  /* Gradient chuyển động cho Nút bấm */
+  @keyframes gradient-shift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  
+  /* --- Utility Classes --- */
+  .animate-float { animation: float 6s ease-in-out infinite; }
+  .animate-spin-slow { animation: spin-slow 15s linear infinite; }
+  
+  .btn-liquid {
+    background-size: 200% 200%;
+    animation: gradient-shift 3s ease infinite;
+  }
+  
+  .glass-panel {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0.15));
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
+  }
+  
+  .weather-glass {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.05));
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 10px 40px 0 rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Delay cho hiệu ứng lượn sóng */
+  .wave-1 { animation: bounce-wave 2s ease-in-out infinite 0.1s; }
+  .wave-2 { animation: bounce-wave 2s ease-in-out infinite 0.3s; }
+  .wave-3 { animation: bounce-wave 2s ease-in-out infinite 0.5s; }
+  .wave-4 { animation: bounce-wave 2s ease-in-out infinite 0.7s; }
+  .wave-5 { animation: bounce-wave 2s ease-in-out infinite 0.9s; }
